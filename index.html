@@ -1889,12 +1889,12 @@ function surroundingStyle(feature) {
 
 function mikitaContextStyle() {
   return {
-    color: "#888888",
-    weight: 1.2,
-    opacity: 0.55,
-    fillColor: "#888888",
-    fillOpacity: 0.04,
-    dashArray: "4,4"
+    color: "#ffffff",
+    weight: 2.5,
+    opacity: 0.9,
+    fillColor: "#ffffff",
+    fillOpacity: 0.12,
+    dashArray: "6,5"
   };
 }
 
@@ -1991,7 +1991,18 @@ const surroundingLayer = L.geoJSON(surroundingData, {
   }
 }).addTo(map);
 
-map.fitBounds(surroundingLayer.getBounds(), { padding: [40, 40] });
+// Fit the initial view to the meaningful land area: the Mikita context parcels
+// plus the Section 13/12 adjoining-lot polygons. The Eurich/Dutro and Hendricks
+// markers sit many miles away (Simla, etc.) and would blow out the zoom if
+// included here -- they're still fully visible by panning/zooming out, and
+// each has its own popup.
+const focusBounds = L.featureGroup([mikitaContextLayer]).getBounds();
+surroundingLayer.eachLayer(function (l) {
+  if (l.feature.geometry.type !== 'Point') {
+    focusBounds.extend(l.getBounds());
+  }
+});
+map.fitBounds(focusBounds, { padding: [60, 60] });
 
 const baseLayers = {
   "Satellite": satellite,
