@@ -693,15 +693,22 @@ svg.leaflet-image-layer.leaflet-interactive path {
 
 <div id="title-panel" class="panel">
   <h1>Adjoining &amp; Surrounding Families &mdash; Parcel Map</h1>
-  <p>Standalone companion to the Mikita Ranch map, focused on the land <em>around</em> the family's own ground: the pre-1900s Section&nbsp;13/12 homestead neighbors (amber), the Eurich/Dutro branch descended from Helen Trojanovich (green), and the single-touchpoint Hendricks family (gray). The Mikita family's own parcels are shown faded/outlined for orientation only &mdash; toggle them off via the layer control (top right) for a clean surrounding-only view.</p>
+  <p>Standalone companion to the Mikita Ranch map, focused on the land <em>around</em> the family's own ground: the pre-1900s Section&nbsp;13/12 homestead neighbors (amber), the Eurich/Dutro branch descended from Helen Trojanovich (cyan), and the single-touchpoint Hendricks family (light gray). The Mikita family's own parcels are shown in their original per-branch colors (see legend) for direct comparison &mdash; toggle any layer off via the layer control (top right).</p>
 </div>
 
 <div id="legend-panel" class="panel">
   <h2>Surrounding &amp; adjoining parcels</h2>
   <div class="legend-row"><span class="swatch" style="background:#e09f3e"></span>Section 13/12 adjoining homestead patentees (c.1900&ndash;01)</div>
-<div class="legend-row"><span class="swatch" style="background:#588157"></span>Eurich/Dutro (Helen Trojanovich branch)</div>
-<div class="legend-row"><span class="swatch" style="background:#adb5bd"></span>Hendricks &mdash; unrelated, 1 touchpoint only</div>
-<div class="legend-row"><span class="swatch" style="background:#888888; opacity:0.5"></span>Mikita family land (context only)</div>
+<div class="legend-row"><span class="swatch" style="background:#00d4ff"></span>Eurich/Dutro (Helen Trojanovich branch)</div>
+<div class="legend-row"><span class="swatch" style="background:#e8e8ff"></span>Hendricks &mdash; unrelated, 1 touchpoint only</div>
+<h2 style="margin-top:10px;">Mikita family land</h2>
+<div class="legend-row"><span class="swatch" style="background:#ffb703"></span>Rodger / Jason</div>
+<div class="legend-row"><span class="swatch" style="background:#1f8aff"></span>Living Trust (Ernest L. &amp; Jean Ann)</div>
+<div class="legend-row"><span class="swatch" style="background:#8ac926"></span>Larry J. Mikita heirs</div>
+<div class="legend-row"><span class="swatch" style="background:#ff5a1f"></span>Rodger &amp; Kathleen</div>
+<div class="legend-row"><span class="swatch" style="background:#9d4edd"></span>Harry / Daryl &amp; Kirk</div>
+<div class="legend-row"><span class="swatch" style="background:#ef476f"></span>Joseph &amp; Joyce</div>
+<div class="legend-row"><span class="swatch" style="background:#06d6a0"></span>Ernest S. &amp; Robin</div>
 </div>
 
 <script>
@@ -1759,7 +1766,7 @@ const surroundingData = {
     "owner": "Muriel M. Eurich (Life Est.); Gordon A. & Dawna Lou Eurich",
     "branch": "Eurich/Dutro (Helen Trojanovich branch)",
     "legal": "SE4 Sec.21, T10S R62W",
-    "color": "#588157",
+    "color": "#00d4ff",
     "approx": true,
     "approx_note": "Approximate pin \u2014 position extrapolated from the PLSS section grid, not pulled from Assessor GIS boundaries.",
     "acres": 160
@@ -1773,7 +1780,7 @@ const surroundingData = {
     "owner": "Vincent Craig / Blair Alan / Darren Eurich Trust (surface); split mineral interests across all 5 Gen.2 lines",
     "branch": "Eurich/Dutro (Helen Trojanovich branch)",
     "legal": "SW4 Sec.23, T10S R62W",
-    "color": "#588157",
+    "color": "#00d4ff",
     "approx": true,
     "approx_note": "One physical quarter-section; surface (R100533) and severed mineral rights (R101745, R101746, R101747, R101749, R120279, R120280, R120281, R120282, R120283) are recorded as 10 separate accounts. Position approximate.",
     "acres": 160
@@ -1787,7 +1794,7 @@ const surroundingData = {
     "owner": "Harold A. & Alana D. Eurich",
     "branch": "Eurich/Dutro (Helen Trojanovich branch)",
     "legal": "NE4 Sec.28, T10S R62W",
-    "color": "#588157",
+    "color": "#00d4ff",
     "approx": true,
     "approx_note": "Approximate pin \u2014 position extrapolated from the PLSS section grid, not pulled from Assessor GIS boundaries.",
     "acres": 160
@@ -1801,7 +1808,7 @@ const surroundingData = {
     "owner": "Dawna Lou & Gordon A. Eurich; Muriel M. Eurich (Life Est.)",
     "branch": "Eurich/Dutro (Helen Trojanovich branch)",
     "legal": "NW4 Sec.28, T10S R62W",
-    "color": "#588157",
+    "color": "#00d4ff",
     "approx": true,
     "approx_note": "Approximate pin \u2014 position extrapolated from the PLSS section grid, not pulled from Assessor GIS boundaries.",
     "acres": 160
@@ -1815,7 +1822,7 @@ const surroundingData = {
     "owner": "Vincent Craig / Darren L. / Blair A. Eurich",
     "branch": "Eurich/Dutro (Helen Trojanovich branch)",
     "legal": "Sec.26, T10S R62W (severed minerals, aliquot not specified in source)",
-    "color": "#588157",
+    "color": "#00d4ff",
     "approx": true,
     "approx_note": "Aliquot not specified in the source parcel index \u2014 pin placed at Section 26's approximate center. Sits somewhere under the same section where the Mikita Living Trust holds surface land (R100537's SE4 Sec.26 portion) \u2014 not confirmed to be the identical quarter-quarter."
    },
@@ -1828,7 +1835,7 @@ const surroundingData = {
     "owner": "Carol Ann & Darrel E. Dutro",
     "branch": "Eurich/Dutro (Helen Trojanovich branch)",
     "legal": "S2NE4, SE4NW4, NW4NW4 Sec.26, T10S R62W",
-    "color": "#588157",
+    "color": "#00d4ff",
     "approx": true,
     "approx_note": "Approximate pin \u2014 position extrapolated from the PLSS section grid, not pulled from Assessor GIS boundaries."
    },
@@ -1841,7 +1848,7 @@ const surroundingData = {
     "owner": "Multiple Eurich-branch households (see popup)",
     "branch": "Eurich/Dutro (Helen Trojanovich branch)",
     "legal": "Sec.35, T10S R60W \u2014 Simla town lots (Sioux Ave, Cheyenne Ave, Pueblo Ave, Summit St)",
-    "color": "#588157",
+    "color": "#00d4ff",
     "approx": true,
     "approx_note": "8 separate town-lot accounts bundled at one pin \u2014 individual lot boundaries not sourced. R100287 (Gerald E. & Barbara J. Eurich) is flagged in the source research as likely an unconnected open-market purchase, not part of the family chain."
    },
@@ -1854,7 +1861,7 @@ const surroundingData = {
     "owner": "David A. Eurich; Robert L. Eurich; Dolores Darlene Eurich Summers",
     "branch": "Eurich/Dutro (Helen Trojanovich branch) \u2014 generation unplaced",
     "legal": "Sec.4/5/6, T10S R61W/R62W (severed minerals)",
-    "color": "#588157",
+    "color": "#00d4ff",
     "approx": true,
     "approx_note": "Confirmed sibling group by shared address; not yet placed in a specific generation. Pin is an approximate area placement near the Ramah cluster, not a sourced boundary."
    },
@@ -1867,7 +1874,7 @@ const surroundingData = {
     "owner": "June E. Hendricks; Clarence J., David & Perry W. Ashcraft; Margaret M. Vermillion",
     "branch": "Hendricks (unrelated family \u2014 single transaction touchpoint)",
     "legal": "SW4SW4 Sec.17, T12S R58W, Simla (severed minerals)",
-    "color": "#adb5bd",
+    "color": "#e8e8ff",
     "approx": true,
     "approx_note": "NOT a blood or marriage connection to the Mikita/Trojanovich/Eurich tree. The only real link: June E. Hendricks was a 1982 co-grantor on the deed that sold the Eurich founders their first Simla property. The other 17 parcels held by this separate Hendricks family are deliberately excluded from this map.",
     "acres": 40
@@ -1887,14 +1894,13 @@ function surroundingStyle(feature) {
   };
 }
 
-function mikitaContextStyle() {
+function mikitaStyle(feature) {
   return {
-    color: "#ffffff",
+    color: feature.properties.color,
     weight: 2.5,
-    opacity: 0.9,
-    fillColor: "#ffffff",
-    fillOpacity: 0.12,
-    dashArray: "6,5"
+    opacity: 0.95,
+    fillColor: feature.properties.color,
+    fillOpacity: 0.22
   };
 }
 
@@ -1930,12 +1936,13 @@ function buildSurroundingPopup(p) {
   return html;
 }
 
-function buildMikitaContextPopup(p) {
+function buildMikitaPopup(p) {
   const acresText = (p.acres !== undefined && p.acres !== null) ? ' \u2014 ' + p.acres + ' ac' : '';
   return '<div class="popup-title">' + p.account + acresText + '</div>' +
     '<div class="popup-row"><b>Owner:</b> ' + p.owner + '</div>' +
     '<div class="popup-row"><b>Legal:</b> ' + p.legal + '</div>' +
-    '<div class="popup-row" style="color:#888; font-style:italic;">Mikita family land \u2014 shown for context only. See the main Mikita Ranch map for full ownership and patent history.</div>';
+    '<div class="popup-row"><b>Branch:</b> ' + p.branch + '</div>' +
+    '<div class="popup-row" style="color:#888; font-style:italic;">See the main Mikita Ranch map for full patent history.</div>';
 }
 
 const map = L.map('map', { zoomControl: true }).setView([39.185, -104.22], 12);
@@ -1966,11 +1973,13 @@ const hillshadeOverlay = L.tileLayer('https://server.arcgisonline.com/ArcGIS/res
 satellite.addTo(map);
 referenceOverlay.addTo(map);
 
-// --- Mikita family land: faded context layer ---
-const mikitaContextLayer = L.geoJSON(mikitaCoreData, {
-  style: mikitaContextStyle,
+// --- Mikita family land: original branch colors, same treatment as adjoining parcels ---
+const mikitaLayer = L.geoJSON(mikitaCoreData, {
+  style: mikitaStyle,
   onEachFeature: function (feature, layer) {
-    layer.bindPopup(buildMikitaContextPopup(feature.properties), { maxWidth: 260 });
+    layer.bindPopup(buildMikitaPopup(feature.properties), { maxWidth: 280 });
+    layer.on('mouseover', function () { layer.setStyle({ weight: 4, fillOpacity: 0.38 }); });
+    layer.on('mouseout', function () { mikitaLayer.resetStyle(layer); });
   }
 }).addTo(map);
 
@@ -1996,7 +2005,7 @@ const surroundingLayer = L.geoJSON(surroundingData, {
 // markers sit many miles away (Simla, etc.) and would blow out the zoom if
 // included here -- they're still fully visible by panning/zooming out, and
 // each has its own popup.
-const focusBounds = L.featureGroup([mikitaContextLayer]).getBounds();
+const focusBounds = L.featureGroup([mikitaLayer]).getBounds();
 surroundingLayer.eachLayer(function (l) {
   if (l.feature.geometry.type !== 'Point') {
     focusBounds.extend(l.getBounds());
@@ -2013,7 +2022,7 @@ const overlays = {
   "Roads &amp; place labels (hybrid overlay)": referenceOverlay,
   "Hillshade relief": hillshadeOverlay,
   "Surrounding &amp; adjoining families": surroundingLayer,
-  "Mikita family land (context)": mikitaContextLayer
+  "Mikita family land": mikitaLayer
 };
 L.control.layers(baseLayers, overlays, { collapsed: false, position: 'topright' }).addTo(map);
 L.control.scale({ position: 'bottomright' }).addTo(map);
